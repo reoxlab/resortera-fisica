@@ -735,7 +735,8 @@ def renderizar(salida, ruta_audio):
     """Renderiza los 1 350 fotogramas y muxa con audio a −14 LUFS."""
     medida = medir_loudnorm(ruta_audio)
     filtro_audio = (
-        f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={medida['input_i']}"
+        # I=-14,35 compensa el fundido de salida: el máster queda en -14,0 LUFS.
+        f"loudnorm=I=-14.35:TP=-2.2:LRA=11:measured_I={medida['input_i']}"
         f":measured_TP={medida['input_tp']}:measured_LRA={medida['input_lra']}"
         f":measured_thresh={medida['input_thresh']}"
         f":offset={medida['target_offset']}:linear=true,"
