@@ -522,7 +522,7 @@ def escena_angulos(img, d, t):
                 flecha(d, cam.p(x, y), cam.p(x + vx * 0.09, y + vy * 0.09), color, 7)
             if not aterrizado:
                 px, py = cam.p(x, y)
-                texto_centrado(d, min(px + 64, 985), py - 58, f"{ang}°",
+                texto_centrado(d, min(px + 64, 945), py - 58, f"{ang}°",
                                fuente(46, "ExtraBold"), color + (255,))
         if aterrizado:
             marcador_alcance(d, cam, TRAY[ang]["alcance_m"],
@@ -581,10 +581,10 @@ def escena_arrastre(img, d, t):
     if t >= 23.0:
         dibujar_proyectil(d, cam, xs, ys, GRIS, fantasma=True)
         px, py = cam.p(xs, ys)
-        texto_centrado(d, px, py - 86, "sin aire", fuente(40, "ExtraBold"), GRIS + (255,))
+        texto_centrado(d, max(120, min(960, px)), py - 86, "sin aire", fuente(40, "ExtraBold"), GRIS + (255,))
         dibujar_proyectil(d, cam, x, y)
         px, py = cam.p(x, y)
-        texto_centrado(d, px, py + 92, "con aire", fuente(40, "ExtraBold"), DORADO + (255,))
+        texto_centrado(d, max(120, min(960, px)), py + 92, "con aire", fuente(40, "ExtraBold"), DORADO + (255,))
     if aterrizado:
         marcador_alcance(d, cam, TRAY[45]["alcance_m"],
                          f"{fmt(TRAY[45]['alcance_m'])} m", DORADO)
