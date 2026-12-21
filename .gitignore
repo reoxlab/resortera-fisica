@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+muestra-*.png
+mosaico-*.png
+*.mp4
+audio/ace-raw/
+audio/*.wav
+audio/*.log
