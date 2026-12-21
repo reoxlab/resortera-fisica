@@ -1,0 +1,17 @@
+config_path = "acestep-v15-turbo"
+caption = "Epic cinematic techno soundtrack for a physics slingshot science video, instrumental, driving four-on-the-floor kick, elastic tension build-up, explosive drop, pulsing analog bass, soaring supersaw arpeggios, triumphant, no vocals"
+lyrics = "[Instrumental]"
+instrumental = true
+duration = 45
+bpm = 132
+keyscale = "D minor"
+timesignature = "4"
+thinking = false
+backend = "pt"
+offload_to_cpu = true
+batch_size = 1
+seed = 20270214
+use_random_seed = false
+inference_steps = 8
+audio_format = "wav"
+save_dir = "/home/rixuko/resortera-fisica/audio/ace-raw"
