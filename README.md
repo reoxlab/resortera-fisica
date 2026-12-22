@@ -5,7 +5,7 @@ gigante con física propia en Python: ley de Hooke, energía elástica,
 tres ángulos de lanzamiento a igual energía, arrastre aerodinámico
 contra vacío e impacto contra una torre de bloques con cuerpos rígidos
 propios (impulsos secuenciales con fricción; pymunk no está instalado en
-Magi y no se usó).
+el equipo local y no se usó).
 
 ## Parámetros propios declarados
 
@@ -44,10 +44,10 @@ alta y derriba 6 de los 14 bloques.
 - `test_fisica.py` — tests: energía, alcance analítico v²·sen(2θ)/g
   contra RK4 sin arrastre, efecto del arrastre, torre estable sin
   impacto y derrumbe con impacto.
-- `render.py` — dibujo con PIL y mux con ffmpeg; audio ACE-Step 1.5
+- `render.py` — dibujo con PIL y mux con ffmpeg; audio instrumental
   normalizado a −14 LUFS.
 - `audio/ace-step-resortera.toml` — configuración de la música generada
-  con ACE-Step 1.5 en Magi (instrumental, semilla 20270214).
+  con generación local de música en local (instrumental, semilla 20270214).
 - `assets/logo-v2.png` — logo v2 circuito dorado de Reox Lab.
 
 ## Uso
@@ -59,4 +59,4 @@ python3 render.py --muestra 0.4,6.2,30,43.5   # fotogramas de control
 python3 render.py               # vídeo completo con audio
 ```
 
-Simulado con Python. Música generada con ACE-Step 1.5.
+Simulado con Python. Música instrumental generada localmente.
